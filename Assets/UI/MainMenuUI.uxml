@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="BackgroundWrapper" style="flex-grow: 1; width: 100%; height: 100%; background-color: rgb(6, 12, 233); flex-direction: row;">
+        <ui:VisualElement name="ButtonsWrapper" style="flex-grow: 1; flex-direction: column; top: auto; -unity-text-align: upper-center; flex-basis: auto; align-items: stretch; align-self: center; align-content: auto;">
+            <ui:Button text="Create A Board" name="CreateButton" style="flex-direction: column; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 12px; border-top-right-radius: 12px; border-bottom-right-radius: 12px; border-bottom-left-radius: 12px; -unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); background-color: rgb(188, 188, 188); justify-content: flex-start; margin-right: 25%; margin-left: 25%;"/>
+            <ui:Button text="View Past Boards" name="ViewButton" style="border-top-left-radius: 12px; border-top-right-radius: 12px; border-bottom-right-radius: 12px; border-bottom-left-radius: 12px; -unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); margin-left: 25%; margin-right: 25%;"/>
+        </ui:VisualElement>
+        <ui:Label text="Custom Trivia Board Maker" name="Title" style="-unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); font-size: 25px; color: rgb(229, 229, 229); -unity-text-align: middle-center; align-self: center;"/>
+    </ui:VisualElement>
+</ui:UXML>
