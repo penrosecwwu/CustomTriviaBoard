@@ -2,51 +2,51 @@
     <ui:VisualElement name="BackgroundPanel" style="flex-grow: 1; background-color: rgb(6, 12, 233); flex-direction: row;">
         <ui:VisualElement name="ColumnOneWrapper" style="flex-grow: 1; flex-direction: column; flex-basis: auto; align-self: auto; align-items: stretch; background-color: rgb(0, 0, 0);">
             <ui:Label text="Category One" name="ColumnOneCategory" style="-unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); color: rgb(229, 229, 229); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; flex-grow: 1; align-self: auto; justify-content: center; align-items: auto; align-content: auto; -unity-text-align: middle-center; background-color: rgb(6, 12, 233);"/>
-            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1;"/>
-            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1;"/>
-            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1;"/>
-            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1;"/>
-            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1;"/>
+            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
         </ui:VisualElement>
         <ui:VisualElement name="ColumnTwoWrapper" style="flex-grow: 1; flex-direction: column; flex-basis: auto; align-self: auto; align-items: stretch; background-color: rgb(0, 0, 0);">
             <ui:Label text="Category Two" name="ColumnOneCategory" style="-unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); color: rgb(229, 229, 229); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; flex-grow: 1; align-self: auto; justify-content: center; align-items: auto; align-content: auto; -unity-text-align: middle-center; background-color: rgb(6, 12, 233);"/>
-            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1;"/>
-            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1;"/>
-            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1;"/>
-            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1;"/>
-            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1;"/>
+            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
         </ui:VisualElement>
         <ui:VisualElement name="ColumnThreeWrapper" style="flex-grow: 1; flex-direction: column; flex-basis: auto; align-self: auto; align-items: stretch; background-color: rgb(0, 0, 0);">
             <ui:Label text="Category Three" name="ColumnOneCategory" style="-unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); color: rgb(229, 229, 229); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; flex-grow: 1; align-self: auto; justify-content: center; align-items: auto; align-content: auto; -unity-text-align: middle-center; background-color: rgb(6, 12, 233);"/>
-            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1;"/>
-            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1;"/>
-            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1;"/>
-            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1;"/>
-            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1;"/>
+            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
         </ui:VisualElement>
         <ui:VisualElement name="ColumnFourWrapper" style="flex-grow: 1; flex-direction: column; flex-basis: auto; align-self: auto; align-items: stretch; background-color: rgb(0, 0, 0);">
             <ui:Label text="Category Four" name="ColumnOneCategory" style="-unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); color: rgb(229, 229, 229); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; flex-grow: 1; align-self: auto; justify-content: center; align-items: auto; align-content: auto; -unity-text-align: middle-center; background-color: rgb(6, 12, 233);"/>
-            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1;"/>
-            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1;"/>
-            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1;"/>
-            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1;"/>
-            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1;"/>
+            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
         </ui:VisualElement>
         <ui:VisualElement name="ColumnFiveWrapper" style="flex-grow: 1; flex-direction: column; flex-basis: auto; align-self: auto; align-items: stretch; background-color: rgb(0, 0, 0);">
             <ui:Label text="Category Five" name="ColumnOneCategory" style="-unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); color: rgb(229, 229, 229); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; flex-grow: 1; align-self: auto; justify-content: center; align-items: auto; align-content: auto; -unity-text-align: middle-center; background-color: rgb(6, 12, 233);"/>
-            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1;"/>
-            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1;"/>
-            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1;"/>
-            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1;"/>
-            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1;"/>
+            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
         </ui:VisualElement>
         <ui:VisualElement name="ColumnSixWrapper" style="flex-grow: 1; flex-direction: column; flex-basis: auto; align-self: auto; align-items: stretch; background-color: rgb(0, 0, 0);">
             <ui:Label text="Category Six" name="ColumnOneCategory" style="-unity-font-definition: url(&quot;project://database/Assets/ITC_%20Korinna%20Normal.ttf?fileID=12800000&amp;guid=6b364614c25731648a4dc1f4022dc42e&amp;type=3#ITC_ Korinna Normal&quot;); color: rgb(229, 229, 229); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; flex-grow: 1; align-self: auto; justify-content: center; align-items: auto; align-content: auto; -unity-text-align: middle-center; background-color: rgb(6, 12, 233);"/>
-            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1;"/>
-            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1;"/>
-            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1;"/>
-            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1;"/>
-            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1;"/>
+            <ui:Button text="$200" name="ColumnOne200" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$400" name="ColumnOne400" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$600" name="ColumnOne600" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$800" name="ColumnOne800" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
+            <ui:Button text="$1000" name="ColumnOne1000" style="flex-grow: 1; background-color: rgb(6, 12, 233);"/>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>
